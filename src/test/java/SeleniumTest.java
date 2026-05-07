@@ -32,7 +32,6 @@ public class SeleniumTest {
         driver = new ChromeDriver(options);
 
         wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-
         driver.manage().window().maximize();
         driver.get("https://www.demoblaze.com/");
     }
